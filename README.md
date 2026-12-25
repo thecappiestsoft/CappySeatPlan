@@ -1,5 +1,7 @@
 # CappySeatPlan – plan miejsc w klasie
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappySeatPlan na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyseatplan/)
+
 **Aplikacja: https://app.cappysoft.pl/CappySeatPlan/**
 
 Narzędzie dla nauczyciela. Wklejasz listę klasy, wybierasz układ ławek, dodajesz reguły, a kapibara rozsadza uczniów. Każde miejsce można potem zmienić ręcznie.
