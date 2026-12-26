@@ -33,3 +33,6 @@ main:focus { outline: none; } /* fokus programowy po zmianie ekranu */
 /* 1.4.12: zwiększone odstępy między literami i słowami nie wypychają treści poza wąski ekran */
 @media (max-width: 420px) { header .rzad:has(.logo), header .logo, header .logo span { min-width: 0; } header .logo span { overflow-wrap: anywhere; } header .rzad > button { flex: none; } }
 @media (max-width: 360px) { .krok { min-width: 0; overflow-wrap: anywhere; } .dwa > * { min-width: 0; } .tempo .tryb { flex-wrap: wrap; } }
+
+/* Przyciski przesuwania ławki */
+.przes { margin: .5rem 0; gap: .4rem; }

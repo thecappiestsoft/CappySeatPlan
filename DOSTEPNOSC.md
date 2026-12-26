@@ -13,12 +13,13 @@ Błędy WCAG w axe przed i po poprawkach: 244 → 0. Liczone łącznie na wszyst
 - [x] Jeden nagłówek główny na każdym ekranie, `<main>`, link „Przejdź do treści” (1.3.1, 2.4.1)
 - [x] Fokus zostaje na miejscu po przerysowaniu ekranu, a po zmianie ekranu przechodzi na treść (2.4.3)
 - [x] Widoczny fokus na przyciskach, miejscach i ławkach, co najmniej 3 : 1 (2.4.7, 1.4.11)
-- [x] Zamiana miejsc klawiaturą (Enter) i kliknięciem zamiast przeciągania; brak pułapek (2.1.1, 2.1.2, 2.5.7) – wyjątki w „Do zrobienia”
+- [x] Zamiana miejsc, „Bez miejsca” i przesuwanie ławki: klawiaturą i kliknięciem zamiast przeciągania; brak pułapek (2.1.1, 2.1.2, 2.5.7)
+- [x] „Zaznacz wybrane miejsca” działa także klawiszem Enter lub spacją (2.1.1)
 - [x] Klawisze L, R i Delete działają tylko na zaznaczonym miejscu lub ławce (2.1.4)
 - [x] Kontrast tekstu co najmniej 4,5 : 1 (1.4.3)
 - [x] Nazwa miejsca zawiera imię, literę A/B, blokadę i niespełnioną regułę (4.1.2, 1.4.1)
 - [x] Imiona na planie są dostępne dla czytnika także na rzutniku i w podglądzie wydruku (1.1.1)
-- [x] Rozsadzenie, zamiana miejsc i sprzeczne reguły ogłaszane (4.1.3)
+- [x] Rozsadzenie, zamiana miejsc, nowe położenie ławki i sprzeczne reguły ogłaszane (4.1.3)
 - [x] „Mniej ruchu” w oknie „Dane i ustawienia” zatrzymuje animacje (2.2.2)
 - [x] Powiększenie 400% (320 px) bez przewijania strony w poziomie (1.4.10)
 - [x] Zwiększone odstępy tekstu nie psują układu (1.4.12)
@@ -26,9 +27,6 @@ Błędy WCAG w axe przed i po poprawkach: 244 → 0. Liczone łącznie na wszyst
 
 ## Do zrobienia
 
-- [ ] Przesuwanie ławki: działa przeciąganiem i strzałkami, ale nie samym klikaniem (2.5.7). Pomysł: przyciski ze strzałkami w karcie „Zaznaczona ławka”.
-- [ ] Zabranie osobie miejsca („bez miejsca”) działa tylko przeciąganiem (2.1.1, 2.5.7). Pomysł: przycisk obok „Zablokuj”.
-- [ ] „Zaznacz wybrane miejsca” działa tylko myszą lub dotykiem (2.1.1). Pomysł: Enter na miejscu.
 - [ ] Test z NVDA i test ręczny klawiaturą.
 
 ## Znane ograniczenia
